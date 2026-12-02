@@ -11,7 +11,8 @@
     "08_dashboard.js",
     "09_horario.js",
     "10_caratulas.js",
-    "11_novedades.js"
+    "11_novedades.js",
+    "12_detector_notas.js"
   ],
   "rutas": [
     {
@@ -53,7 +54,8 @@
         "calificadorestudiante.aspx"
       ],
       "modulos": [
-        "07_calculadora.js"
+        "07_calculadora.js",
+        "12_detector_notas.js"
       ]
     },
     {
@@ -87,7 +89,8 @@
         "02_adblocker.js",
         "08_dashboard.js",
         "09_horario.js",
-        "11_novedades.js"
+        "11_novedades.js",
+        "12_detector_notas.js"
       ]
     }
   ]
