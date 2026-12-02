@@ -8,6 +8,7 @@
     { "key": "monitorTareasEnabled", "label": "Monitor de Tareas", "default": true },
     { "key": "vistaCursosActivada", "label": "Limpieza de Cursos", "default": true },
     { "key": "vistaMinimalistaActivada", "label": "Vista Minimalista", "default": true },
-    { "key": "caratulasEnabled", "label": "Generador de Carátulas", "default": true }
+    { "key": "caratulasEnabled", "label": "Generador de Carátulas", "default": true },
+    { "key": "detectorNotasEnabled", "label": "Detector de Notas", "default": true }
   ]
 }
